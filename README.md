@@ -63,6 +63,14 @@ ranma's plugin API: https://github.com/masshirodev/ranma/blob/main/doc/CONFIG.md
 "Pane handles", "Pickers and prompts", "A plugin's state", "Hooks").
 ```
 
+## Where the badge goes
+
+The badge's owner is `watch`. ranma shows it with every other plugin's
+badge, wherever `ranma.titlebar` lists `badges`. To put it somewhere of its
+own, name it: `ranma.titlebar { left = { "title", "badge:watch" }, right = { "badges" } }`.
+That needs a ranma with `ranma.has("badge_owner")`; on an older one the badge
+stays with the others.
+
 ## Binds and commands
 
 | Key / command | |

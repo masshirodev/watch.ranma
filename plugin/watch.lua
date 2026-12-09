@@ -51,6 +51,9 @@ ranma.option("watch.badges", {
 })
 
 local OWNER = "watch"
+-- Declared, so a title row can place this badge by name (badge:watch); a
+-- ranma without it shows it at `badges` as ever.
+if ranma.has and ranma.has("badge_owner") then ranma.badge_owner(OWNER) end
 local store = ranma.store("watch")   -- watchers: root -> { pane, command }; commands: root -> command
 
 local function fail(err)
